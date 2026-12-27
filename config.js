@@ -9,5 +9,5 @@ window.TRIP_CONFIG = {
     messagingSenderId: '43931038264',
     appId: '1:43931038264:web:7ba08614897806f69beccd'
   },
-  scriptUrl: '請貼上'
+  scriptUrl: 'https://script.google.com/macros/s/AKfycbxL12-Cjv3jakVavecDbJU9dJ6S60F7YbrKutvodKinKEONlG3Rix4rcoL8vIJKXoLY/exec'
 };
