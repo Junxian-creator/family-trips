@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<!--
+背景說明（修改前先讀）
+1. 家人在路上單手拿手機看，長輩也要會用。
+2. 打開第一眼只做一件事：出發前補行李、旅途中準時出發、結束後看回顧。
+3. 唯一亮點：出發前是滿版照片倒數，旅途中與結束後是旅程路線。
+裝置：手機優先，電腦版另排版面。
+資料：文字與小圖存在 Firebase（要有通行碼才讀得到），原圖存在管理人員的 Google Drive。這個公開的網站程式裡沒有任何家人的資料。
+身分：一位管理人員（Google 登入），其他人自己填名字加入；權限由資料庫規則檢查。
+不做：分帳、聊天、即時定位、上傳護照影本、代訂車票。
+-->
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<title>一起旅行</title>
+<meta name="description" content="家人朋友共用的旅遊頁面：倒數、行程、行李清單、照片與回顧。">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="strict-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#FBF9F4">
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-title" content="一起旅行">
+<meta property="og:title" content="一起旅行">
+<meta property="og:description" content="點開填名字，就能看行程和行李清單。">
+<meta property="og:image" content="https://junxian-creator.github.io/family-trips/og-image.jpg">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+<button class="fresh" id="fresh" data-act="reload" hidden>網站有新版，按這裡更新</button>
+<div class="shell join" id="shell">
+  <header class="side">
+    <a class="brand" href="#trips" id="toTrips" aria-describedby="tripsHint"><strong><span id="tripName"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5"/></svg></strong><span id="tripDates"></span></a><span class="sr" id="tripsHint">看所有旅程</span>
+    <nav id="nav" aria-label="主要功能"></nav>
+    <div class="who" id="meBox"></div>
+  </header>
+  <main id="main" tabindex="-1"></main>
+</div>
+<dialog id="sheet"><div id="sheetIn"></div></dialog>
+<div id="toast" role="status"></div>
+<script src="config.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
